@@ -17,12 +17,6 @@ Here are three examples of tables personally crafted for Chemmy Tables.
 
 ![Chemmy Tables - Table 1](public/images/table-1.jpg)
 
-**Video Demonstrations**
-
-- [Watch Table #1 – Chemmy T Logo](public/videos/chemmy-table-1-logo.mp4)
-- [Watch Table #1 – Chemmy T Lettering](public/videos/chemmy-table-1-letters.mp4)
-
-
 
 
 ### Table Design 2
